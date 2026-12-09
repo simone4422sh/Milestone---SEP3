@@ -7,6 +7,7 @@ public interface MilestoneModel
   String getCourse();
   String getSubject();
   int getCompletedTaskCount();
+  int getTaskTotal();
   int getProgressPercentage();
   LocalDateTime getDeadline();
 }

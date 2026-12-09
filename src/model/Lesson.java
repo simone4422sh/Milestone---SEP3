@@ -5,6 +5,7 @@ public class Lesson {
   private ArrayList<Task> tasks;
   private String title;
 
+
   public Lesson(String title) {
     this.title = title;
     this.tasks = new ArrayList<>();
