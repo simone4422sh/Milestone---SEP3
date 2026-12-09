@@ -5,6 +5,7 @@
 <?import javafx.scene.text.*?>
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="246.0" prefWidth="474.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1">
+
    <children>
       <ProgressBar fx:id="progressBar" layoutX="90.0" layoutY="113.0" prefHeight="42.0" prefWidth="294.0" progress="0.0" />
       <Label fx:id="subjectLabel" layoutX="38.0" layoutY="66.0" prefHeight="30.0" prefWidth="186.0" text="subject">

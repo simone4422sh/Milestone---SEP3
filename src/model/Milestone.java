@@ -7,11 +7,11 @@ public class Milestone
   private String subject;
   private String description;
   private String reward;
-  private LocalDateTime deadline;
+  private String deadline;
 
 
   public Milestone(String course, String subject, String description, String reward,
-      LocalDateTime deadline)
+      String deadline)
   {
     this.course = course;
     this.subject = subject;
@@ -39,7 +39,7 @@ public class Milestone
     return reward;
   }
 
-  public LocalDateTime getDeadline()
+  public String getDeadline()
   {
     return deadline;
   }

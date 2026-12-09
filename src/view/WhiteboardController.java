@@ -29,8 +29,11 @@ public class WhiteboardController
         subjectLabel.setText(model.getSubject());
         completedTaskCountLabel.setText(String.valueOf(model.getCompletedTaskCount())); //numbers get converted to Strings
         taskTotalLabel.setText(String.valueOf(model.getTaskTotal()));
-        progressBar.setProgress(model.getProgressPercentage()/100.0); //Makes it from an int to double, from 0.0 to 1.0
-        //Vi mangler en til Deadline
+        progressBar.setProgress(model.getProgressPercentage()/100.0);//Makes it from an int to double, from 0.0 to 1.0
+        deadlineLabel.setText(model.getDeadline());
+        // jeg har ændret deadline metoden til at retunere en string i stedet for. det giver visuelt det
+        // samme billede som nedtælling, men det er bare meget nemmere for os at skrive det en at bøvle med ekstra kode i main.
     }
 
 }
+

@@ -17,7 +17,8 @@ public class ViewHandler {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("WhiteboardMilestone.fxml"));
         Parent root = loader.load(); //loader reads FXML file, builds layout and creates the controller
         WhiteboardController controller = loader.getController(); //gets the controller
-        controller.init(this, model); //this ViewHandler and the model is given to the controller
+        controller.init(this, model);//this ViewHandler and the model is given to the controller
+        controller.updateView();
         scene = new Scene(root);
     }
     public void whiteboardScene() {

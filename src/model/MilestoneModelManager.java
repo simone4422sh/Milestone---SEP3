@@ -1,5 +1,4 @@
 package model;
-import java.time.LocalDateTime;
 
 public class MilestoneModelManager implements MilestoneModel
 {
@@ -10,12 +9,18 @@ public class MilestoneModelManager implements MilestoneModel
   public MilestoneModelManager()
   {
     this.student = new Student();
+    this.milestone = new Milestone("SW-Pro1",
+        "Inheritance",
+        "In Java, it is possible to inherit attributes and methods from one class to another.",
+        "Rundbold",
+        "7 days");
+    this.lesson = new Lesson("Lesson 1 ");
 
   }
 
   @Override public String getReward()
   {
-    return "";
+    return milestone.getReward();
   }
 
   @Override public String getCourse()
@@ -43,7 +48,7 @@ public class MilestoneModelManager implements MilestoneModel
     return lesson.getProgressPercentage();
   }
 
-  @Override public LocalDateTime getDeadline()
+  @Override public String getDeadline()
   {
     return milestone.getDeadline();
   }
