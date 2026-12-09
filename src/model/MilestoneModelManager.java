@@ -1,7 +1,7 @@
 package model;
 import java.time.LocalDateTime;
 
-public class MilestoneModelManager implements MilestoneModel
+public class MilestoneModelManager
 {
   private Milestone milestone;
   private Lesson lesson;

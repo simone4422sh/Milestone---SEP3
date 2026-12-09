@@ -26,6 +26,11 @@ public class Lesson
     return tasks.size();
   }
 
+  public ArrayList<Task> getTasks()
+  {
+    return tasks;
+  }
+
   public int getProgressPercentage()
   {
     int completedCount = 0;
