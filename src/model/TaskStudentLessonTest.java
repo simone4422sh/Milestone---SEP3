@@ -23,29 +23,10 @@ public class TaskStudentLessonTest
     ArrayList<Task> tasks = lesson.getTasks();
 
 
-
-    while (true) {
-      System.out.println("Total task: " + lesson.getTaskTotal());
-
-      System.out.println("Complted Tasks: " + student.getCompletedTaskCount());
-      System.out.println("\n" + lesson.getTitle());
-      for (int i = 0; i < tasks.size(); i++)
-      {
-        String check = tasks.get(i).isCompleted() ? " ✓" : "";
-        System.out.println((i + 1) + ". " + tasks.get(i).getTitle() + check);
+      while (student.getCompletedTaskCount() != tasks.size()) {
+          student.completeTask(lesson, scanner);
 
       }
-
-      if (student.getCompletedTaskCount() == tasks.size()) {
-        break;
-      }
-
-      System.out.print("Choose a task number to complete: ");
-      int choice = scanner.nextInt();
-      student.completeTask(tasks.get(choice - 1));
-
-
-    }
 
 
   }
