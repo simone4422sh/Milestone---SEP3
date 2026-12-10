@@ -1,5 +1,7 @@
 package model;
 
+import java.time.LocalDateTime;
+
 public interface MilestoneModel
 {
   String getReward();
@@ -8,5 +10,5 @@ public interface MilestoneModel
   int getTaskTotal();
   int getCompletedTaskCount();
   int getProgressPercentage();
-  String getDeadline();
+  LocalDateTime getDeadline();
 }

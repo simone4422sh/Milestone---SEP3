@@ -4,45 +4,28 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity"
-            minWidth="-Infinity" prefHeight="246.0" prefWidth="474.0"
-            xmlns="http://javafx.com/javafx/17.0.2-ea"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="view.WhiteboardController"
-            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-            xsi:schemaLocation="http://javafx.com/javafx/17.0.2-ea
-http://javafx.com/javafx/17.0.2-ea ">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="246.0" prefWidth="474.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.WhiteboardController">
 
    <children>
-      <ProgressBar fx:id="progressBar" layoutX="90.0" layoutY="113.0"
-                   prefHeight="42.0" prefWidth="294.0" progress="0.0"/>
-      <Label fx:id="subjectLabel" layoutX="38.0" layoutY="66.0"
-             prefHeight="30.0" prefWidth="186.0" text="subject">
+      <ProgressBar fx:id="progressBar" layoutX="90.0" layoutY="113.0" prefHeight="42.0" prefWidth="294.0" progress="0.0" />
+      <Label fx:id="subjectLabel" layoutX="38.0" layoutY="66.0" prefHeight="30.0" prefWidth="186.0" text="subject">
          <font>
-            <Font size="20.0"/>
+            <Font size="20.0" />
          </font>
       </Label>
-      <Label fx:id="courseLabel" layoutX="38.0" layoutY="22.0" prefHeight="36.0"
-             prefWidth="186.0" text="Course">
+      <Label fx:id="courseLabel" layoutX="38.0" layoutY="22.0" prefHeight="36.0" prefWidth="186.0" text="Course">
          <font>
-            <Font size="25.0"/>
+            <Font size="25.0" />
          </font>
       </Label>
-      <Label fx:id="deadlineLabel" alignment="CENTER_RIGHT" layoutX="325.0"
-             layoutY="31.0" prefHeight="18.0" prefWidth="118.0"
-             text="Deadline"/>
-      <Label fx:id="progressLabel" alignment="CENTER" layoutX="325.0"
-             layoutY="159.0" prefHeight="18.0" prefWidth="20.0" text="/"/>
-      <Label fx:id="rewardLabel" alignment="CENTER" layoutX="92.0"
-             layoutY="177.0" prefHeight="46.0" prefWidth="294.0" text="Reward">
+      <Label fx:id="deadlineLabel" alignment="CENTER_RIGHT" layoutX="325.0" layoutY="31.0" prefHeight="18.0" prefWidth="118.0" text="Deadline" />
+      <Label fx:id="progressLabel" alignment="CENTER" layoutX="325.0" layoutY="159.0" prefHeight="18.0" prefWidth="20.0" text="/" />
+      <Label fx:id="rewardLabel" alignment="CENTER" layoutX="92.0" layoutY="177.0" prefHeight="46.0" prefWidth="294.0" text="Reward">
          <font>
-            <Font size="30.0"/>
+            <Font size="30.0" />
          </font>
       </Label>
-      <Label fx:id="taskTotalLabel" layoutX="345.0" layoutY="159.0"
-             prefHeight="18.0" prefWidth="75.0" text="Total"/>
-      <Label fx:id="completedTaskCountLabel" alignment="CENTER_RIGHT"
-             layoutX="240.0" layoutY="159.0" prefHeight="18.0" prefWidth="85.0"
-             text="completed"/>
+      <Label fx:id="taskTotalLabel" layoutX="345.0" layoutY="159.0" prefHeight="18.0" prefWidth="75.0" text="Total" />
+      <Label fx:id="completedTaskCountLabel" alignment="CENTER_RIGHT" layoutX="240.0" layoutY="159.0" prefHeight="18.0" prefWidth="85.0" text="completed" />
    </children>
 </AnchorPane>
