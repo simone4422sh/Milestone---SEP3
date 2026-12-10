@@ -20,8 +20,8 @@ public class MilestoneModelManager implements MilestoneModel
     lesson.addTasks(new Task("Task1"));
     lesson.addTasks(new Task("Task2"));
     lesson.addTasks(new Task("Task3"));
-    student.completeTask(lesson, new Scanner(System.in));
   }
+
 
   @Override public String getReward()
   {
@@ -56,5 +56,14 @@ public class MilestoneModelManager implements MilestoneModel
   @Override public LocalDateTime getDeadline()
   {
     return milestone.getDeadline();
+  }
+  @Override public void completeTask(int choice)
+  {
+    student.completeTask(lesson, choice);
+  }
+
+  @Override public void printLesson()
+  {
+    lesson.printLesson();
   }
 }

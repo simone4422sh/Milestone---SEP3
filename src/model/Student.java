@@ -4,6 +4,13 @@ public class Student
 {
     private int completedTaskCount;
 
+    public void completeTask(Lesson lesson, int choice)
+    {
+        Task task = lesson.getTasks().get(choice - 1);
+        task.markCompleted();
+        completedTaskCount++;
+    }
+
     public void completeTask(Lesson lesson, Scanner scanner){
         lesson.printLesson();
 

@@ -11,4 +11,7 @@ public interface MilestoneModel
   int getCompletedTaskCount();
   int getProgressPercentage();
   LocalDateTime getDeadline();
+  void completeTask(int choice);
+  void printLesson();
+  // tilføjede 2 void
 }
