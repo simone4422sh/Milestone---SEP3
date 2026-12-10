@@ -4,6 +4,8 @@ import javafx.scene.control.Label;
 import javafx.scene.control.ProgressBar;
 import model.MilestoneModel;
 
+import java.time.LocalDateTime;
+
 public class WhiteboardController
 {
     @FXML private Label courseLabel;
@@ -30,9 +32,8 @@ public class WhiteboardController
         completedTaskCountLabel.setText(String.valueOf(model.getCompletedTaskCount())); //numbers get converted to Strings
         taskTotalLabel.setText(String.valueOf(model.getTaskTotal()));
         progressBar.setProgress(model.getProgressPercentage()/100.0);//Makes it from an int to double, from 0.0 to 1.0
-        deadlineLabel.setText(String.valueOf(model.getDeadline()));
-        // jeg har ændret deadline metoden til at retunere en string i stedet for. det giver visuelt det
-        // samme billede som nedtælling, men det er bare meget nemmere for os at skrive det en at bøvle med ekstra kode i main.
+        int daysLeft = model.getDeadline().getDayOfYear() - LocalDateTime.now().getDayOfYear();
+        deadlineLabel.setText(daysLeft + " days left");
     }
 
 }
